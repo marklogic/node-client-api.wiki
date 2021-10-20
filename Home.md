@@ -1,6 +1,6 @@
-**# Welcome to the node-client-api wiki!**
+# Welcome to the node-client-api wiki!
 
-**# Data Movement in the Node.js API**
+# Data Movement in the Node.js API
 ## Concurrency and Large Data Sets in Node.js
 Node.js provides concurrency through multiple waits for IO responses, instead of multiple threads. This strategy avoids the challenges and risks of multi-threaded programming for middle-tier clients that are IO rather than compute intensive.
 
