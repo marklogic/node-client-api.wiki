@@ -106,7 +106,9 @@ The Node.js API documents object adds a writeAll() function equivalent to the DM
 ***
 
 ## Node-client-api - 2.9.0
-### Exporting Rows
-The Node.js API rows object adds a queryAll() function, equivalent to the DMSDK RowBatcher with the following signature:
 
-**queryAll(batchView, options)**
+### Exporting Documents
+
+The Node.js API documents object adds a readAll() function equivalent to the DMSDK ExportListener with the following signature:
+
+**readAll(options)**
