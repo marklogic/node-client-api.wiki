@@ -13,7 +13,7 @@ From the server perspective, thread and memory consumption is at the sweet spot,
 Clients should avoid exceeding the optimum concurrency level for either client or server. 
 
 ### Detection of Server Factors
-To determine the appropriate level of concurrency, the client must become aware of server capacity, as reflected by the number of hosts for the database, the number of threads available on those hosts, and (for query management) the number of forests. The Node.js API objects for data movement call the internal endpoints to inspect server state during initialization. 
+To determine the appropriate level of concurrency, the client must become aware of server capacity, as reflected by the number of hosts for the database, the number of threads available on those hosts, and (for query management) the number of forests. The Node.js API objects for data movement calls the internal endpoints to inspect server state during initialization. 
 
 ### IO With Node.js Streams
 Node.js provides streams as the standard representation for large data sets. Conforming to this standard, the Node.js API data movement functions are factories that return:
