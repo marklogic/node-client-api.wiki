@@ -74,5 +74,5 @@ The Node.js API documents object adds a writeAll() function equivalent to the DM
   An example for using the writeAll api has been added to the examples folder on node-client-api  - 
     https://github.com/marklogic/node-client-api/blob/develop/examples/writeAll-documents.js 
 
-  JS docs - https://github.com/marklogic/node-client-api/pull/610/files
+  JS docs - https://docs.marklogic.com/jsdoc/documents.html#writeAll
 
