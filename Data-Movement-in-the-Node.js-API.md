@@ -76,3 +76,60 @@ The Node.js API documents object adds a writeAll() function equivalent to the DM
 
   JS docs - https://docs.marklogic.com/jsdoc/documents.html#writeAll
 
+***
+
+## Node-client-api - 2.9.0
+
+### Collecting Document uris- queryAll api
+The Node.js API documents object adds a queryAll() function equivalent to the DMSDK QueryBatcher with the following signature:
+
+queryAll(query, options)
+
+The parameters:
+
+![Screen Shot 2021-11-23 at 11 06 24 AM](https://user-images.githubusercontent.com/19510878/154594346-842c31f1-fce5-4f8d-844f-350ef3eb85dd.png)
+
+
+
+
+The return value:
+
+a stream.Readable that sends document URI output read from the database to the application in string mode or (for arrays of strings) object mode.
+
+The properties of the options object:
+
+
+![Screen Shot 2022-02-17 at 4 28 20 PM](https://user-images.githubusercontent.com/19510878/154594464-a44c0475-32d8-46c2-bdd7-03e8d6f2d47a.png)
+
+
+
+Example and JS Docs -
+An example for using the queryAll api has been added to the examples folder on node-client-api -
+ 
+https://github.com/marklogic/node-client-api/blob/develop/examples/queryAll-documents.js 
+
+JS docs - https://docs.marklogic.com/jsdoc/documents.html#queryAll 
+
+### Exporting Documents - readAll api
+
+The Node.js API documents object adds a readAll() function equivalent to the DMSDK ExportListener with the following signature:
+
+readAll(options)
+
+The parameters:
+![Screen Shot 2022-02-17 at 4 30 01 PM](https://user-images.githubusercontent.com/19510878/154594611-3dd56765-a6ec-4c5c-9bf6-6282597816b5.png)
+
+The return value:
+
+a stream.Duplex that receives document URI input from the application in string mode or (for arrays of strings) object mode and sends document descriptors with the content and/or document URI as output to the application in object mode
+
+The properties of the options object:
+![Screen Shot 2022-02-17 at 4 31 29 PM](https://user-images.githubusercontent.com/19510878/154594802-e58f253d-261a-4058-b02d-4a3beee4c671.png)
+![Screen Shot 2022-02-17 at 4 33 04 PM](https://user-images.githubusercontent.com/19510878/154594940-da1fc1f6-4e89-4fbb-9e49-512b79ba5a28.png)
+
+Example and JS Docs -
+An example for using the readAll api has been added to the examples folder on node-client-api -
+
+https://github.com/marklogic/node-client-api/blob/develop/examples/readAll-documents.js
+
+JS docs - https://docs.marklogic.com/jsdoc/documents.html#readAll
